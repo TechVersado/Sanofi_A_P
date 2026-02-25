@@ -1,0 +1,214 @@
+{
+   "status": "success",
+   "dictref":"Glossary",
+   "terms" : [
+  {
+    "term": "action potential",
+    "definition": "rapid change in charge across the cell membrane of a neuron; as sodium ions flood the cell, adjacent regions of the membrane are depolarized, opening their voltage-gated ion channels such that the depolarization spreads along the membrane, creating a long-distance signal with an all-or-nothing response"
+  },
+  {
+    "term": "antibody",
+    "definition": "highly specialized protein that protects the body from foreign substances by recognizing, binding with, and inactivating bacteria, toxins, and some viruses",
+    "aliases": "antibodies"
+  },
+  {
+    "term": "antigen",
+    "definition": "substance recognized by the body as foreign (foreign proteins, like viruses or bacteria), provoking an immune response",
+    "aliases": "antigens"
+  },
+  {
+    "term": "autoimmune",
+    "definition": "involves the loss of the immune system’s ability to distinguish self-antigens and foreign antigens, resulting in the body mounting an immune response against its own tissues"
+  },
+  {
+    "term": "autonomic",
+    "definition": "involuntary functions controlled by the branch of the nervous system that controls “fight-or-flight” and “rest-and-digest” responses"
+  },
+  {
+    "term": "axon",
+    "definition": "process or fiber that generates electrical impulses, typically conveying them away from the cell body; each neuron has just one axon",
+    "aliases": "axons"
+  },
+  {
+    "term": "basal nuclei",
+    "definition": "three nuclei (or masses of tissue) located deep in the cerebral cortex; historically called the basal ganglia; responsible for movement but also involved in cognition and emotion"
+  },
+  {
+    "term": "basement membrane",
+    "definition": "thin layer composed of extracellular material in mucosa surfaces to which epithelial cells attach"
+  },
+  {
+    "term": "bilobed",
+    "definition": "having two lobes"
+  },
+  {
+    "term": "clone",
+    "definition": "a population of identical cells with the ability to recognize the same specific antigen as the original lymphocyte; the result of clonal selection",
+    "aliases": "clonal selection"
+  },
+  {
+    "term": "complement",
+    "definition": "set of over 30 plasma proteins that typically circulate in inactive forms; when activated, complement proteins act in a cascade that causes the destruction of foreign cells and enhances inflammation and phagocytosis"
+  },
+  {
+    "term": "costimulation",
+    "definition": "a process by which a T cell receives a second signal in addition to binding a foreign antigen; needed for T cell activation"
+  },
+  {
+    "term": "cytokine",
+    "definition": "small protein hormone that has many functions, including regulating the activity of immune cells of both innate and adaptive immunity",
+    "aliases": "cytokines"
+  },
+  {
+    "term": "cytotoxic",
+    "definition": "toxic or destructive to cells"
+  },
+  {
+    "term": "demyelinating",
+    "definition": "involving the removal or destruction of the myelin sheath surrounding nerves"
+  },
+  {
+    "term": "dendrite",
+    "definition": "branchlike process or fiber that conducts incoming signals toward the cell body; each neuron may have multiple dendrites (sometimes hundreds)",
+    "aliases": "dendrites"
+  },
+  {
+    "term": "differentiation",
+    "definition": "the process by which a cell develops from an unspecialized to a specialized state"
+  },
+  {
+    "term": "effector",
+    "definition": "a cell, tissue, or organ that produces the final result of a stimulus",
+    "aliases": "effectors"
+  },
+  {
+    "term": "endothelial",
+    "definition": "describes the lining of blood vessels, lymphatic vessels, and cavities of the heart"
+  },
+  {
+    "term": "epithelium (pl. epithelia)",
+    "definition": "tissue that covers the body’s surface and lines vessels, ducts, and body cavities",
+    "aliases": "epithelia, epithelium"
+  },
+  {
+    "term": "ganglion (pl. ganglia)",
+    "definition": "cluster of nerve cell bodies in the peripheral nervous system",
+    "aliases": "ganglion, ganglia"
+  },
+  {
+    "term": "glial cell",
+    "definition": "supportive cell of the nervous system; also called neuroglia or glia",
+    "aliases": "glial cells"
+  },
+  {
+    "term": "gyri",
+    "definition": "hills or folds in the cortical tissue"
+  },
+  {
+    "term": "hematopoiesis",
+    "definition": "process by which blood cells and immune cells are generated from hematopoietic stem cells"
+  },
+  {
+    "term": "humoral",
+    "definition": "refers to the body’s humors or fluids (blood, lymph, etc.); humoral or antibody-mediated immunity is so named because it involves antibodies that bind to antigens in the humors of the body"
+  },
+  {
+    "term": "interstitial fluid",
+    "definition": "fluid that exists in between cells; also called extracellular fluid"
+  },
+  {
+    "term": "kinin",
+    "definition": "a broad term referring to a group of polypeptides with significant biological activity; these molecules can affect smooth muscle contraction, cause hypotension, enhance blood flow and the permeability of small capillaries through vasodilation, and trigger pain",
+    "aliases": "kinins"
+  },
+  {
+    "term": "lectin",
+    "definition": "protein that stimulates lymphocytes to proliferate",
+    "aliases": "lectins"
+  },
+  {
+    "term": "lymphocyte",
+    "definition": "type of white blood cell that forms in bone marrow and matures in lymphoid tissue; includes T cells and B cells",
+    "aliases": "lymphocytes"
+  },
+  {
+    "term": "major histocompatibility complex (MHC)",
+    "definition": "self-antigen proteins that are unique to each person and mark the surface of each cell in the human body (except red blood cells); two major types of MHCs (MHC-I and MHC-II) help T cells identify antigens as foreign and not self",
+    "aliases": "major histocompatibility complex"
+  },
+  {
+    "term": "medulla oblongata",
+    "definition": "region of the brainstem containing nuclei that control vomiting, heart rate, breathing rate, blood vessel diameter, etc."
+  },
+  {
+    "term": "microbe",
+    "definition": "organism that includes bacteria, viruses, protozoa, some algae and fungi, and some worms",
+    "aliases": "microbes"
+  },
+  {
+    "term": "midbrain",
+    "definition": "region of the brainstem with reflex centers for hearing and vision"
+  },
+  {
+    "term": "myelinated",
+    "definition": "axons covered with a fatty, waxy, whitish material (myelin) that provides insulation and protection and increases nerve impulse transmission speed"
+  },
+  {
+    "term": "neuroglia",
+    "definition": "supportive cell of the nervous system; also called glial cell or glia"
+  },
+  {
+    "term": "pathogen",
+    "definition": "microorganism (eg, bacteria, fungi, viruses) that causes disease",
+    "aliases": "pathogens"
+  },
+  {
+    "term": "pericyte",
+    "definition": "stem cell located in small veins and blood capillaries",
+    "aliases": "pericytes"
+  },
+  {
+    "term": "phagocyte",
+    "definition": "cell that engulfs and digests particles or cells that are harmful to the body",
+    "aliases": "phagocytes"
+  },
+  {
+    "term": "pons",
+    "definition": "brain area that connects the midbrain and medulla; functions in breathing rate and depth and information relay from the cerebrum to cerebellum"
+  },
+  {
+    "term": "proliferation",
+    "definition": "the act of increasing numbers by reproducing similar forms"
+  },
+  {
+    "term": "reflex arc",
+    "definition": "the path followed by a nerve impulse to produce a reflex action"
+  },
+  {
+    "term": "reticular formation",
+    "definition": "functions in cortical alertness by filtering out repetitive stimuli and regulating visceral and skeletal muscle activity"
+  },
+  {
+    "term": "somatic nervous system",
+    "definition": "the division of the nervous system that controls output to skeletal muscles; also known as the voluntary nervous system"
+  },
+  {
+    "term": "sulci",
+    "definition": "valleys or grooves in the cortical tissue"
+  },
+  {
+    "term": "T cell receptors (TCRs)",
+    "definition": "antigen receptors on T cell surfaces that recognize and bind foreign antigen fragments presented as part of antigen-MHC complexes",
+    "aliases": "T-cell receptor (TCR), T-cell receptor (TCR)"
+  },
+  {
+    "term": "tight junction",
+    "definition": "location where membranes of neighboring cells are bound tightly together to form an impermeable barrier",
+    "aliases": "tight junctions"
+  },
+  {
+    "term": "unmyelinated",
+    "definition": "axons that are not covered with myelin; see myelinated for comparison"
+  }
+]
+}
